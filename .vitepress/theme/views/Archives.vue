@@ -4,6 +4,8 @@
       <h1 class="name">文章</h1>
       <sup v-if="theme.postData?.length" class="num">{{ theme.postData.length }}</sup>
     </div>
+    <!-- 归档页顶部展示广告 -->
+    <AdUnit slot="8130414416" format="auto" wrapper-class="home-ad" />
     <div class="archives-list">
       <div v-for="(year, index) in theme.archivesData.year" :key="index" class="year-list">
         <span class="year">{{ year }}</span>

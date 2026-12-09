@@ -10,6 +10,7 @@
       :data-ad-slot="slot"
       :data-ad-format="format"
       :data-ad-layout="layout || null"
+      :data-ad-layout-key="layoutKey || null"
       data-full-width-responsive="true"
     ></ins>
   </div>
@@ -23,6 +24,8 @@ const props = defineProps({
   format: { type: String, default: "auto" },
   // 文章内嵌布局：in-article
   layout: { type: String, default: "" },
+  // 信息流广告的 layout-key（AdSense 后台生成代码中若带 -xx+xx 串则填这里）
+  layoutKey: { type: String, default: "" },
   wrapperClass: { type: String, default: "" },
 });
 

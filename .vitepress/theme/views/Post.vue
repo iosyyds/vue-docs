@@ -66,6 +66,8 @@
         <References />
         <!-- 版权 -->
         <Copyright v-if="frontmatter.copyright !== false" :postData="postMetaData" />
+        <!-- 正文后文字广告（信息流） -->
+        <AdUnit slot="2455537980" format="fluid" wrapper-class="article-ad" />
         <!-- 其他信息 -->
         <div class="other-meta">
           <div class="all-tags">
@@ -97,7 +99,7 @@
         <!-- 评论 -->
         <Comments ref="commentRef" />
       </article>
-      <Aside showToc />
+      <Aside showToc variant="post" />
     </div>
   </div>
 </template>

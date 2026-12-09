@@ -18,10 +18,12 @@
         </a>
         <!-- 分类总览 -->
         <TypeBar :type="showTags ? 'tags' : 'categories'" />
+        <!-- 首页顶部横向多重广告 -->
+        <AdUnit slot="6597201855" format="autorelaxed" wrapper-class="home-ad" />
         <!-- 文章列表 -->
         <PostList :listData="postData" />
         <!-- 首页横向展示广告 -->
-        <AdUnit slot="7941690929" format="auto" wrapper-class="home-ad" />
+        <AdUnit slot="7941690930" format="auto" wrapper-class="home-ad" />
         <!-- 分页 -->
         <Pagination
           :total="allListTotal"
@@ -38,7 +40,7 @@
         />
       </div>
       <!-- 侧边栏 -->
-      <Aside />
+      <Aside variant="home" />
     </div>
   </div>
 </template>
