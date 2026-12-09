@@ -6,8 +6,6 @@
     </div>
     <!-- 归档页顶部展示广告 -->
     <AdUnit slot="8130414416" format="auto" wrapper-class="home-ad" />
-    <!-- 归档列表信息流广告 -->
-    <AdUnit slot="6411588039" format="fluid" wrapper-class="home-ad" />
     <div class="archives-list">
       <div v-for="(year, index) in theme.archivesData.year" :key="index" class="year-list">
         <span class="year">{{ year }}</span>

@@ -9,6 +9,8 @@
         共 {{ count }} 个{{ type === "categories" ? "分类" : "标签" }}
       </span>
     </div>
+    <!-- 分类 / 标签页信息流广告 -->
+    <AdUnit slot="6411588039" format="fluid" wrapper-class="taxonomy-ad" />
     <!-- 列表 -->
     <div class="type-lists" :class="type">
       <a
